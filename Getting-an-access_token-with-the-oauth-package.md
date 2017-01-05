@@ -1,0 +1,13 @@
+# How to get an access token via oauth2 (no callback aka oob)
+
+First, get your client_id and client_secret from mastodon as detailed [here](https://github.com/Gargron/mastodon/wiki/API#oauth-apps)
+
+```javascript
+var OAuth2 = require('oauth').OAuth2;
+
+var oauth = new OAuth2('client_id', 'client_secret', 'https://mastodon.social', null, '/oauth/token');
+var url = oauth.getAuthorizeUrl({ redirect_uri: 'urn:ietf:wg:oauth:2.0:oob', response_type: 'code' });
+// Get the user to open up the url in their browser and get the code
+
+oauth.getOAuthAccessToken('code from the authorization page that user should paste into your app', { grant_type: 'authorization_code', redirect_uri: 'urn:ietf:wg:oauth:2.0:oob' }, function(err, accessToken, refreshToken, res) { console.log(accessToken); })
+```
