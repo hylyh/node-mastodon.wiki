@@ -5,7 +5,7 @@ First, get your client_id and client_secret from mastodon as detailed [here](htt
 ```javascript
 var OAuth2 = require('oauth').OAuth2;
 
-var oauth = new OAuth2('client_id', 'client_secret', 'https://mastodon.social', null, '/oauth/token');
+var oauth = new OAuth2('your_client_id', 'your_client_secret', 'https://mastodon.social', null, '/oauth/token');
 var url = oauth.getAuthorizeUrl({ redirect_uri: 'urn:ietf:wg:oauth:2.0:oob', response_type: 'code' });
 // Get the user to open up the url in their browser and get the code
 
