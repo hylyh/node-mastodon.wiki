@@ -1,6 +1,6 @@
 # How to get an access token via oauth2 (no callback aka oob)
 
-First, get your client_id and client_secret from mastodon as detailed [here](https://github.com/Gargron/mastodon/wiki/API#oauth-apps)
+First, get your client_id and client_secret from mastodon as detailed [here](https://github.com/tootsuite/mastodon/blob/master/docs/Using-the-API/API.md#oauth-apps)
 
 ```javascript
 var OAuth2 = require('oauth').OAuth2;
