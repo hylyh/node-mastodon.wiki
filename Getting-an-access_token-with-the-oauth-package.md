@@ -11,3 +11,7 @@ var url = oauth.getAuthorizeUrl({ redirect_uri: 'urn:ietf:wg:oauth:2.0:oob', res
 
 oauth.getOAuthAccessToken('code from the authorization page that user should paste into your app', { grant_type: 'authorization_code', redirect_uri: 'urn:ietf:wg:oauth:2.0:oob' }, function(err, accessToken, refreshToken, res) { console.log(accessToken); })
 ```
+
+# How to do it without thinking very hard
+
+If you don't want to run through that whole process, you can use [this browser-based tool](https://tinysubversions.com/notes/mastodon-bot/index.html) that walks you through the process.
